@@ -50,7 +50,7 @@ export default function App() {
     setEditingTx(null);
   };
 
-  // DELETE
+  // DELETEe
   const handleDelete = (id) => {
     setTransactions((prev) => prev.filter((tx) => tx.id !== id));
   };
