@@ -67,9 +67,6 @@ export default function App() {
     <div className="app-shell">
       <header className="app-header">
         <div className="brand">
-          <div className="brand-logo" aria-hidden="true">
-            Rp
-          </div>
           <div>
             <h1 className="brand-title">DompetKu</h1>
           </div>
